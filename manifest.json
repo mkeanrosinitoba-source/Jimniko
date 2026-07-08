@@ -1,0 +1,25 @@
+{
+  "name": "Lyrics Setlist App",
+  "short_name": "Lyrics Setlist",
+  "description": "A lyrics sheet and setlist manager for live performers",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D0D0F",
+  "theme_color": "#0D0D0F",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iIzBEMEQwRiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LXNpemU9IjEyMCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJPc3dhbGQiIGZpbGw9IiNFOEEzM0QiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGR5PSIuM2VtIj7igJvigJvigJs8L3RleHQ+PC9zdmc+",
+      "sizes": "200x200",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NzAgODAwIj48cmVjdCB3aWR0aD0iNTcwIiBoZWlnaHQ9IjgwMCIgZmlsbD0iIzBEMEQwRiIvPjwvc3ZnPg==",
+      "sizes": "570x800",
+      "type": "image/svg+xml"
+    }
+  ]
+}
